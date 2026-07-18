@@ -1,0 +1,11 @@
+node_modules/
+.env
+uploads/projects/*
+uploads/extracted/*
+uploads/results/*
+uploads/reports/*
+!uploads/projects/.gitkeep
+!uploads/extracted/.gitkeep
+!uploads/results/.gitkeep
+!uploads/reports/.gitkeep
+*.log
